@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitTrack AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>FitTrack AI</h1>
+        <p>Your Personal AI Fitness Coach</p>
+    </header>
+
+    <div class="container">
+
+        <!-- BMI Calculator -->
+        <div class="card">
+            <h2>BMI Calculator</h2>
+
+            <input type="number" id="weight" placeholder="Enter Weight (kg)">
+            <input type="number" id="height" placeholder="Enter Height (m)">
+
+            <button onclick="calculateBMI()">Calculate BMI</button>
+
+            <h3 id="bmiResult"></h3>
+        </div>
+
+        <!-- Fitness Goal -->
+        <div class="card">
+            <h2>Select Fitness Goal</h2>
+
+            <select id="goal">
+                <option value="">-- Select Goal --</option>
+                <option value="weightloss">Weight Loss</option>
+                <option value="musclegain">Muscle Gain</option>
+                <option value="fitness">Maintain Fitness</option>
+            </select>
+
+            <button onclick="showWorkout()">Get Workout Plan</button>
+
+            <div id="workoutResult"></div>
+        </div>
+
+        <!-- Water Tracker -->
+        <div class="card">
+            <h2>Daily Water Intake</h2>
+
+            <button onclick="addWater()">Drink Water</button>
+
+            <h3 id="waterCount">0 Glasses</h3>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
